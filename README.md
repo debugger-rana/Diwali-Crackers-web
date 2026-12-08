@@ -51,4 +51,8 @@ npm run preview
 
 ## Purpose and responsible use
 
-This project aims to support local businesses by giving a vendor a simple online storefront for the Diwali season. Product availability, pricing, delivery, and order confirmation should be checked directly with the vendor. Customers and vendors should follow applicable laws, product restrictions, and safety guidance when buying, selling, or using fireworks.
+Built in one day to meet a time-sensitive Diwali business need, this project aims to support a local vendor with a simple online storefront. Product availability, pricing, delivery, and order confirmation should be checked directly with the vendor. Customers and vendors should follow applicable laws, product restrictions, and safety guidance when buying, selling, or using fireworks.
+
+## Contact for changes
+
+For website changes or customizations, the business owner can contact the creator on GitHub: [@debugger-rana](https://github.com/debugger-rana).
